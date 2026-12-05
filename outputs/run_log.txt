@@ -1,0 +1,31 @@
+Raw shape: (96, 2)
+Missing values:
+ date     0
+sales    3
+dtype: int64 
+Duplicate rows: 1
+Outliers detected: ['2021-05']
+Filled 4 missing/outlier values by interpolation. Clean rows: 95
+
+Model comparison on last 12 months (hold-out):
+                                 MAE      RMSE  MAPE %     R2
+Linear Regression           799.546   973.346   1.931  0.936
+Gradient Boosting          1741.816  2132.520   3.931  0.695
+Random Forest              1748.339  2214.613   3.942  0.671
+Seasonal Naive (baseline)  3011.627  3131.134   7.019  0.342
+Best model: Linear Regression
+
+Forecast saved. Next 12 months:
+ 2026-12-01    42120.0
+2027-01-01    40428.0
+2027-02-01    42807.0
+2027-03-01    45550.0
+2027-04-01    48318.0
+2027-05-01    49458.0
+2027-06-01    50626.0
+2027-07-01    50797.0
+2027-08-01    48597.0
+2027-09-01    46943.0
+2027-10-01    44695.0
+2027-11-01    43465.0
+Freq: MS, dtype: float64
