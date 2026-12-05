@@ -1,5 +1,7 @@
 # Predictive Analytics Using Historical Data
+> **Note:** The dataset in this repository is synthetic sample data created for demonstration purposes. The pipeline works with any real dataset in the same format (`date` and `sales` columns).
 
+**Author:** Jayaveanthan V M | Thiranex Internship, Task 3
 Forecasts future monthly sales from historical data using regression and machine-learning models.
 
 ## Pipeline
